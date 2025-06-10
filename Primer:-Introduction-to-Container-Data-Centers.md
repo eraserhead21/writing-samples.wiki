@@ -6,8 +6,6 @@
 
 3. [Example](#example)
 
-# Introduction to Container Data Centers
-
 ## Summary
 
 A container data center is a self-contained, portable computing facility built into a standard shipping container or similar modular enclosure. These units integrate power, cooling, and networking systems alongside IT hardware, making them ideal for companies needing to rapidly scale capacity. They offer a cost-effective and flexible approach to deploying infrastructure in diverse environments—ranging from edge computing sites and remote industrial operations to temporary or disaster recovery locations. 
