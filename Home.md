@@ -8,6 +8,10 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+![](https://github.com/eraserhead21/writing-samples/blob/main/poem.png)
+
+[abhishek.katta.mba21@said.oxford.edu](mailto:abhishek.katta.mba21@said.oxford.edu)
+
 ## Heading 2
 
 ### Heading 3
