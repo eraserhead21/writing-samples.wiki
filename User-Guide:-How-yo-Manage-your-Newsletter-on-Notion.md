@@ -1,17 +1,16 @@
 ## Table of Contents
-1. [User Guide: How to Manage your Newsletter on Notion](#heading-1)
 
-2. [Overview](#heading-2)
+1. [Overview](#heading-2)
 
-3. [What is Notion?](#heading-2)
+2. [What is Notion?](#heading-2)
 
-4. [Setting Up Your Writer Profile and Goals](#heading-2)
+3. [Setting Up Your Writer Profile and Goals](#heading-2)
 
-5. [Capturing and Organizing Ideas](#heading-2)
+4. [Capturing and Organizing Ideas](#heading-2)
 
-6. [Building a Repeatable Writing Process](#heading-2)
+5. [Building a Repeatable Writing Process](#heading-2)
 
-7. [Managing a Content Calendar](#heading-2)
+6. [Managing a Content Calendar](#heading-2)
 
 ## Overview
 
