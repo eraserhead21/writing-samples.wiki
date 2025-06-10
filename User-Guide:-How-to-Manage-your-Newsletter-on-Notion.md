@@ -43,13 +43,11 @@ Figure 3: Example of north star page with motivation, identity and goals.
 Learn how to capture ideas with ease. When you're ready to work on an idea, convert it into a working draft.
 
 Watch this video to streamline your content creation process:
-
 <div align="left">
       <a href="https://www.youtube.com/watch?v=HWFloFmtFN4">
          <img src="https://img.youtube.com/vi/HWFloFmtFN4/0.jpg" style="width:100%;">
       </a>
 </div>
-
 Your 2-step content creation workflow is now ready.
 
 # 4. Building a Repeatable Writing Process
