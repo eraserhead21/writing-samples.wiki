@@ -13,4 +13,4 @@ To download the pdf version of this portfolio, click [here](https://github.com/e
 
 You can access the html portfolio [here](https://htmlpreview.github.io/?https://github.com/eraserhead21/writing-samples/blob/main/html5/index.html) and the DITA-XML source files [here](https://github.com/eraserhead21/writing-samples/tree/main/DITA%20XML%20Source%20Files).
 
-If you have any questions, please reach out to me at [abhishek.katta.mba21@said.oxford.edu](mailto:abhishek.katta.mba21@said.oxford.edu.)
+If you have any questions, please reach out to me at [abhishek.katta.mba21@said.oxford.edu](mailto:abhishek.katta.mba21@said.oxford.edu.).
