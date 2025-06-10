@@ -1,4 +1,6 @@
-# Overview
+# How to Manage your Newsletter on Notion
+
+## Overview
 
 Whether you’re a writer or content creator, you can manage every step of your newsletter creation process on Notion.
 
@@ -11,14 +13,14 @@ This guide covers:
 5. Managing a Content Calendar
 
 
-# 1. What is Notion? 
+## 1. What is Notion? 
 
 Notion is a productivity platform that integrates note-taking, planning and task management, into a single customizable interface.
 Figure 1: Example homepage on Notion workspace.
 
 ![image](https://github.com/eraserhead21/writing-samples/blob/main/userguide_what_is_notion.png)
 
-# 2. Setting Up Your Writer Profile and Goals
+## 2. Setting Up Your Writer Profile and Goals
 
 Define your writing goals and identity for your newsletter on your north star page.
 
@@ -38,7 +40,7 @@ Figure 3: Example of north star page with motivation, identity and goals.
 
 ![image](https://github.com/eraserhead21/writing-samples/blob/main/userguide_notion_northstar.png)
 
-# 3. Capturing and Organizing Ideas
+## 3. Capturing and Organizing Ideas
 
 Learn how to capture ideas with ease. When you're ready to work on an idea, convert it into a working draft.
 
@@ -50,7 +52,7 @@ Watch this video to streamline your content creation process:
 </div>
 Your 2-step content creation workflow is now ready.
 
-# 4. Building a Repeatable Writing Process
+## 4. Building a Repeatable Writing Process
 
 Build a sustainable writing habit by using a Kanban board to systemize your content creation process. 
 Follow these steps:
@@ -69,7 +71,7 @@ Figure 5: Example of planner with status and publication date.
 
 ![image](https://github.com/eraserhead21/writing-samples/blob/main/userguide_newsletterkanban.png)
 
-# 5. Managing a Content Calendar
+## 5. Managing a Content Calendar
 
 Set up a calendar to plan and track publishing dates.
 
