@@ -10,10 +10,3 @@ Carbon Discovery X provides:
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 Onboarding page
-
-
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=HWFloFmtFN4">
-         <img src="https://img.youtube.com/vi/HWFloFmtFN4/0.jpg" style="width:100%;">
-      </a>
-</div>
