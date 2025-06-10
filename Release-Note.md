@@ -7,7 +7,7 @@
 | **Description** | Completed full integration with ABC API.|
  --- | ---
 
-![image](https://github.com/eraserhead21/writing-samples/blob/main/clientrelease_AQI.jpg)
+![image](https://github.com/eraserhead21/writing-samples/blob/main/clientrelease_AQI.png)
 
 **Key Benefits**
 
