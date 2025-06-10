@@ -1,4 +1,17 @@
-# How to Manage your Newsletter on Notion
+## Table of Contents
+1. [User Guide: How to Manage your Newsletter on Notion](#heading-1)
+
+2. [Overview](#heading-2)
+
+3. [What is Notion?](#heading-2)
+
+4. [Setting Up Your Writer Profile and Goals](#heading-2)
+
+5. [Capturing and Organizing Ideas](#heading-2)
+
+6. [Building a Repeatable Writing Process](#heading-2)
+
+7. [Managing a Content Calendar](#heading-2)
 
 ## Overview
 
@@ -16,6 +29,7 @@ This guide covers:
 ## 1. What is Notion? 
 
 Notion is a productivity platform that integrates note-taking, planning and task management, into a single customizable interface.
+
 Figure 1: Example homepage on Notion workspace.
 
 ![image](https://github.com/eraserhead21/writing-samples/blob/main/userguide_what_is_notion.png)
