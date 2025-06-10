@@ -1,6 +1,12 @@
-# Feature Updates
+_7th March 2023_
 
-7th March 2023
+# Table of Contents
+
+1. [Weather API](#1-Weather-API)
+
+2. [Table Widget](#2-table-widget)
+
+3. [Carbon Intensity API](#3-carbon-intensity-api)
 
 ## 1. Weather API
 
