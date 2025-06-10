@@ -11,4 +11,9 @@ Carbon Discovery X provides:
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 Onboarding page
 
-<iframe width="640" height="360" src="https://www.loom.com/embed/5d3430d35e1946a993da8aad1a46dd3e?sid=e3ccbfa9-6b1b-44b1-9068-faeb71b165f5" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=HWFloFmtFN4">
+         <img src="https://img.youtube.com/vi/HWFloFmtFN4/0.jpg" style="width:100%;">
+      </a>
+</div>
