@@ -11,6 +11,6 @@ I'm a technical writer with 7+ years of experience creating training materials, 
 
 To download the pdf version of this portfolio, click [here](https://github.com/eraserhead21/writing-samples/blob/694b27fdb4aeddf2f569e6c56d7c42c9f8e771ff/Abhishek_Katta_Portfolio.pdf). 
 
-You can access the [html portfolio](https://htmlpreview.github.io/?https://github.com/eraserhead21/writing-samples/blob/main/html5/index.html) and the DITA-XML [source files](https://github.com/eraserhead21/writing-samples/tree/main/DITA%20XML%20Source%20Files).
+You can access the html portfolio [here](https://htmlpreview.github.io/?https://github.com/eraserhead21/writing-samples/blob/main/html5/index.html) and the DITA-XML source files [here](https://github.com/eraserhead21/writing-samples/tree/main/DITA%20XML%20Source%20Files).
 
 If you have any questions, please reach out to me at [abhishek.katta.mba21@said.oxford.edu](mailto:abhishek.katta.mba21@said.oxford.edu.)
