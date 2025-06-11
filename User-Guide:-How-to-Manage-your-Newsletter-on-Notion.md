@@ -101,7 +101,3 @@ Figure 6: How to add calendar view.
 Figure 7: Example content calendar view.
 
 ![image](https://github.com/eraserhead21/writing-samples/blob/main/userguide_newsletter_calendar.png)
-
-To setup a writing process for each content piece, read the writing process guide.
-
-To access the DITA-XML source files, refer here. To downloaded pdf version. click here. 
