@@ -1,6 +1,6 @@
 Hi, I’m Abhishek. Welcome to my Technical Content Portfolio.
 
-I'm a technical writer with 7+ years of experience creating training materials, user guides, video walkthroughs, and in-product help for B2B SaaS platforms across data science, healthcare and real estate domains. I'm passionate about using clear communication to bridge technology and end-users.
+I'm a technical writer and former product leader with 7+ years of experience creating training materials, user guides, video walkthroughs, and in-product help for B2B SaaS platforms across data science, healthcare and real estate domains. Now, I'm making the full transition into technical content creation as I'm passionate about using clear communication to bridge technology and end-users.
 
 # Table of Contents
 ## 1. [User Guide: How to Manage your Newsletter on Notion](https://github.com/eraserhead21/writing-samples/wiki/User-Guide:-How-to-Manage-your-Newsletter-on-Notion)
